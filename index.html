@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEROS IA que proteje </title>
+    <!-- Adicionando ícone na aba -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F4F3EF] text-slate-800 min-h-screen flex flex-col justify-between selection:bg-[#16C9A3] selection:text-slate-900 relative overflow-x-hidden font-sans">
+
+    <!-- Grade do fundo principal (Riscas em azul #0A2936 com opacidade suave) -->
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#0A2936_1.5px,transparent_1.5px),linear-gradient(to_bottom,#0A2936_1.5px,transparent_1.5px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-10 pointer-events-none"></div>
+
+    <!-- NAVBAR (Ocupa a largura total da tela) -->
+    <nav class="sticky top-0 z-50 w-full bg-[#0A2936]/90 backdrop-blur-md border-b border-[#16C9A3]/20">
+        <div class="w-full max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <!-- Logo / Nome à esquerda -->
+            <a href="#" class="text-white font-bold hover:text-[#16C9A3] transition-colors text-lg tracking-tight whitespace-nowrap">
+                Veros <span class="text-[#16C9A3] text-sm font-normal">| IA que protege</span>
+            </a>
+
+            <!-- Menu de Links Centralizado -->
+            <div class="hidden md:flex items-center gap-8 text-xs uppercase tracking-widest text-slate-300 font-medium">
+                <a href="#sobre" class="hover:text-[#16C9A3] transition-colors whitespace-nowrap">Sobre</a>
+                <a href="#dados" class="hover:text-[#16C9A3] transition-colors whitespace-nowrap">Validação</a>
+                <a href="#beneficios" class="hover:text-[#16C9A3] transition-colors whitespace-nowrap">Como Funciona</a>
+                <a href="#piloto" class="bg-[#16C9A3] hover:bg-[#13b492] text-[#0A2936] font-bold px-4 py-2 rounded-lg transition-all normal-case tracking-normal">Testar Piloto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="max-w-4xl mx-auto px-6 py-12 relative z-10 flex-grow space-y-20">
+
+        <!-- 1. HERO SECTION -->
+        <section id="sobre" class="text-center pt-8">
+            <span class="inline-block bg-[#0A2936] text-[#16C9A3] text-xs font-semibold px-4 py-1.5 rounded-full border border-[#16C9A3]/30 mb-6 shadow-sm">
+                IA + Visão Computacional Vestível
+            </span>
+            
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#0A2936] tracking-tight mb-4">
+                Assiste. Documenta. Protege.
+            </h1>
+            
+            <p class="text-slate-600 text-base md:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
+                O assistente inteligente em tempo real que guia equipes técnicas na <strong>Construção Civil</strong> e <strong>Manutenção Industrial</strong>, reduzindo erros operacionais e riscos a vida humana com total segurança de dados e conformidade com a LGPD.
+            </p>
+            
+            <a href="#piloto" class="inline-block bg-[#0A2936] hover:bg-[#08212b] text-[#16C9A3] font-bold px-8 py-4 rounded-xl shadow-lg transition-all transform hover:-translate-y-0.5 border border-[#16C9A3]/30">
+                Quero Testar na Minha Equipe
+            </a>
+        </section>
+
+        <!-- 2. PROVA SOCIAL & VALIDAÇÃO DE MERCADO -->
+        <section id="dados" class="scroll-mt-20">
+            <h2 class="text-2xl font-bold text-center text-[#0A2936] mb-8">
+                Por que a Veros é necessária?
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <p class="text-4xl font-extrabold text-[#0C8B8C] mb-2">59,6%</p>
+                    <p class="text-sm text-slate-600 leading-snug">dos profissionais relatam receio de falhar ou esquecer passos críticos em rotinas técnicas complexas.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <p class="text-4xl font-extrabold text-[#16C9A3] mb-2">88,5%</p>
+                    <p class="text-sm text-slate-600 leading-snug">de aceitação e desejo de uso para assistentes de visão computacional vestíveis no campo.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white/80 backdrop-blur-sm p-6 rounded-2xl border border-slate-200 shadow-sm text-center">
+                    <p class="text-4xl font-extrabold text-[#0A2936] mb-2">100%</p>
+                    <p class="text-sm text-slate-600 leading-snug">foco em privacidade, anonimização e conformidade nativa com a LGPD desde o primeiro dia.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. COMO FUNCIONA / BENEFÍCIOS -->
+        <section id="beneficios" class="scroll-mt-20">
+            <h2 class="text-2xl font-bold text-center text-[#0A2936] mb-10">
+                Como a Veros transforma a operação de campo
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white/60 p-6 rounded-xl border border-slate-200/80">
+                    <div class="w-10 h-10 bg-[#16C9A3]/20 rounded-lg flex items-center justify-center mb-4 text-[#0C8B8C] font-bold">01</div>
+                    <h3 class="text-lg font-bold text-[#0A2936] mb-2">Orientação em Tempo Real</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Checagem visual passo a passo durante a execução de tarefas críticas, eliminando o risco de lapsos e retrabalhos dispendiosos no canteiro de obras ou na indústria.</p>
+                </div>
+
+                <div class="bg-white/60 p-6 rounded-xl border border-slate-200/80">
+                    <div class="w-10 h-10 bg-[#16C9A3]/20 rounded-lg flex items-center justify-center mb-4 text-[#0C8B8C] font-bold">02</div>
+                    <h3 class="text-lg font-bold text-[#0A2936] mb-2">Preservação do Conhecimento</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Documentação automática e contínua dos processos dos seus técnicos mais experientes, facilitando o treinamento e padronização da equipe.</p>
+                </div>
+
+                <div class="bg-white/60 p-6 rounded-xl border border-slate-200/80">
+                    <div class="w-10 h-10 bg-[#16C9A3]/20 rounded-lg flex items-center justify-center mb-4 text-[#0C8B8C] font-bold">03</div>
+                    <h3 class="text-lg font-bold text-[#0A2936] mb-2">Privacidade & Usabilidade</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Arquitetura desenvolvida para respeitar a privacidade dos trabalhadores, com foco em ergonomia e baixo impacto no fluxo de trabalho físico.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FORMULÁRIO DE CAPTURA (#PILOTO) -->
+        <section id="piloto" class="scroll-mt-20 bg-white p-8 md:p-10 rounded-3xl border border-slate-200 shadow-xl max-w-2xl mx-auto">
+            <div class="text-center mb-6">
+                <h2 class="text-2xl font-bold text-[#0A2936]">Participe do Programa Piloto</h2>
+                <p class="text-sm text-slate-600 mt-1">Inscreva sua empresa para ser uma das primeiras a testar a tecnologia Veros em operação real.</p>
+            </div>
+
+            <!-- EMBUTIR GOOGLE FORMS OU TALLY AQUI -->
+            <div class="w-full overflow-hidden rounded-xl">
+                <!-- Substitua o atributo src abaixo pelo link do SEU formulário -->
+                <iframe 
+                    src="https://docs.google.com/forms/d/e/1FAIpQLSf8iDWvr0M7Z2vQO0ESXE8JNkr4EOg1XNufiZKi8-8I_rorSg/viewform?usp=publish-editor" 
+                    width="100%" 
+                    height="600" 
+                    frameBorder="0" 
+                    marginHeight="0" 
+                    marginWidth="0"
+                    class="w-full">
+                    Carregando formulário…
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 5. RODAPÉ (FOOTER) -->
+    <footer class="w-full bg-[#0A2936] text-slate-400 py-6 text-center text-xs border-t border-[#16C9A3]/20 relative z-10 mt-12">
+        <p>Veros — Inteligência que protege. Projeto de validação tecnológica.</p>
+    </footer>
+
+</body>
+</html>
